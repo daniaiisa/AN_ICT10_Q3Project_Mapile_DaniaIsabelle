@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DaniaMapile_ProjSub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            text-align: center;
+            background-color: lightpink;
+        }
+        h1 {
+            color: #2b211a;
+            font-family: 'Poppins', sans-serif;
+        }
+        .container {
+            background: beige;
+            padding: 20px;
+            border-radius: 12px;
+            margin: auto;
+        }
+        select {
+            text-align: center;
+        }
+        input {
+            width: 80%;
+            padding: 8px;
+            margin: 10px 0;
+            font-size: 16px;
+        }
+        .btn-primary {
+            background-color: pink;
+            border-color: pink;
+        }
+        .btn-primary:hover {
+            background-color: lightsalmon;
+            border-color: lightsalmon;
+        }
+        #result {
+            margin-top: 15px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .custom-navbar {
+            background-color: rgb(241, 207, 212);
+        }
+        .container p {
+            width: 75%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    </style>
+    <script type="py" src="main1.py"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light custom-navbar">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Home Page</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Checker</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active">Login</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container mt-4 col-md-8 col-lg-6">
+        <h1><b>Create Account</b></h1><br>
+        <input type="text" placeholder="Username" id="username">
+        <input type="password" placeholder="Password" id="password">
+        <div class="text-center">
+            <br><button class="btn btn-primary w-75 d-block mx-auto" py-click="passwrdcheck">Create Account</button>
+        </div>
+        <br><br>
+        <span id="result"></span>
+    </div>
+</body>
+</html>
